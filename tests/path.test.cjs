@@ -1,0 +1,2 @@
+const {Game}=require('../logic.js'),assert=require('node:assert/strict');
+const g=new Game();g.start();let lanes=new Set();for(let i=0;i<300;i++){g.tick(.05);for(let o of g.items)if(o.kind==='log')lanes.add(o.lane)}assert.ok(lanes.size>1,'logs must vary lanes');
