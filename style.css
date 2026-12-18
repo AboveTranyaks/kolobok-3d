@@ -3,3 +3,13 @@ body.title .vignette{background:linear-gradient(100deg,#092f30ef,transparent 82%
 @media(max-width:700px){header{top:max(17px,env(safe-area-inset-top));left:5%;right:5%}.brand small{display:none}.brand{font-size:9px;letter-spacing:1px;gap:8px}.brandmark{width:29px;height:29px;font-size:24px}nav{gap:5px}nav button{padding:9px 10px}nav span{display:none}#overlay{inset:80px 6% 53px;align-items:flex-start}.panel{width:100%;max-width:480px;padding-top:16px}h1{font-size:72px;margin:20px 0 12px;letter-spacing:-3px}.lead{font-size:13px;max-width:310px;line-height:1.6}.title .lead{max-width:270px}.title .actions{margin-top:17px}.controls{gap:12px;margin-top:18px;font-size:10px}.title .note{max-width:250px;font-size:10px}.story{padding:22px;background:#123a38f2;max-height:100%}.story h2{font-size:33px}.song{font-size:14px;line-height:1.4;margin:13px 0}.chapter-tag{display:none}footer{font-size:7px;letter-spacing:.7px}footer span:last-child{display:none}#hud{top:80px}.journey{margin-top:12px;width:210px}.stats{font-size:17px}#touch{bottom:51px}.primary{padding:15px 20px}.actions{margin-top:16px}}
 @media(max-height:600px) and (min-width:701px){#overlay{inset:78px 5% 35px}.panel{padding:12px 0}.story{padding:20px}.song{font-size:13px;line-height:1.25}h1{font-size:76px;margin:15px 0}.lead{font-size:13px;line-height:1.5}.controls{margin-top:14px}.actions{margin-top:15px}.story h2{font-size:32px;margin:12px 0}#hud{top:78px}footer{bottom:12px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+#scene{background:radial-gradient(circle at 54% 26%,#fffed4 0 3%,#ffe8a8 5%,transparent 23%),linear-gradient(#69b7c8,#fff4c4 41%,#759958 42%)}
+#lyric{font: bold clamp(17px,2.1vw,25px) Georgia,serif;color:#ffdd94;min-height:1.3em}
+.home #overlay{inset:auto 0 4%;justify-content:center;text-align:center}
+.home .story{width:auto;padding:14px 28px;max-width:96vw}
+.home .story h2{font-size:clamp(18px,3vw,32px);margin:7px 0}
+.home .actions{margin-top:10px;justify-content:center}
+.home .primary{padding:10px 15px}
+.home footer{display:none}
+.home #scene{background:linear-gradient(#6abec8,#ffdda3 55%,#8caa49 56%)}
+@media(max-height:600px){.home .eyebrow,.home .story h2{display:none}.home .story{padding:9px 16px}.home #overlay{bottom:1%}}
